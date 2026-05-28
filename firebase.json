@@ -1,0 +1,6 @@
+{
+  "apphosting": {
+    "rootDirectory": "./",
+    "liveDirectory": "./dist/angular20-app/browser"
+  }
+}
